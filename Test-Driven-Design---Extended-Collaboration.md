@@ -1,9 +1,9 @@
 Welcome to the TDD wiki!
 
 Test Results
-<pre>
-(venv) val@Vals-MacBook-Pro-16 behave % behave           
-Feature: Application Integration # features/api.feature:1
+
+(venv) val@Vals-MacBook-Pro-16 behave % behave%0D%0A
+Feature: Application Integration # features/api.feature:1%0D%0A
 
   Scenario: GET Customer          # features/api.feature:3
     Given Customer Account: ALFKI # features/steps/api.py:7 0.000s
@@ -34,7 +34,7 @@ Feature: Place Order # features/place_order.feature:1
 14 steps passed, 0 failed, 0 skipped, 0 undefined
 Took 0m0.057s
 (venv) val@Vals-MacBook-Pro-16 behave % 
-</pre>
+
 
 ## Big Bad Order
 
