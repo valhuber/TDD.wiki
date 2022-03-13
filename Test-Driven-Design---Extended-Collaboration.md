@@ -2,7 +2,8 @@ Welcome to the TDD wiki!
 
 Test Results
 
-(venv) val@Vals-MacBook-Pro-16 behave % behave%0D%0A
+(venv) val@Vals-MacBook-Pro-16 behave % behave
+%0D%0A
 Feature: Application Integration # features/api.feature:1%0D%0A
 
   Scenario: GET Customer          # features/api.feature:3
