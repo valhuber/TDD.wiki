@@ -4,10 +4,12 @@ Test Results
 
 (venv) val@Vals-MacBook-Pro-16 behave % behave
 
-Feature: Application Integration # features/api.feature:1%0D%0A
+Feature: Application Integration # features/api.feature:1
 
   Scenario: GET Customer          # features/api.feature:3
+
     Given Customer Account: ALFKI # features/steps/api.py:7 0.000s
+
     When GET Customer API         # features/steps/api.py:11 0.025s
     Then ALFKI retrieved          # features/steps/api.py:23 0.000s
 
