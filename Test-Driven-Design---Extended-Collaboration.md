@@ -7,8 +7,8 @@ Test Results
 Feature: Application Integration # features/api.feature:1
 
   Scenario: GET Customer          # features/api.feature:3   
-    \t\tGiven Customer Account: ALFKI # features/steps/api.py:7 0.000s  
-    When GET Customer API         # features/steps/api.py:11 0.025s
+    Given Customer Account: ALFKI # features/steps/api.py:7 0.000s  
+    (U+0009)When GET Customer API         # features/steps/api.py:11 0.025s
     Then ALFKI retrieved          # features/steps/api.py:23 0.000s
 
   Scenario: GET Department                      # features/api.feature:9
