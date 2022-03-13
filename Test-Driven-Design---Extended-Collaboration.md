@@ -37,7 +37,8 @@ Took 0m0.057s
 </pre>
 
 ## Big Bad Order
-<pre>
+
+```log
  - 2022-03-13 08:45:44,575 - logic_logger - INFO
 Logic Phase:		ROW LOGIC(session=0x105c7ef40) (sqlalchemy before_flush)			 - 2022-03-13 11:08:20,925 - logic_logger - INFO
 ..Order[None] {Insert - client} Id: None, CustomerId: ALFKI, EmployeeId: 1, OrderDate: None, RequiredDate: None, ShippedDate: None, ShipVia: None, Freight: 10, ShipName: None, ShipAddress: None, ShipCity: None, ShipRegion: None, ShipPostalCode: None, ShipCountry: None, AmountTotal: None, Country: None, City: None, Ready: None, OrderDetailCount: None  row: 0x105c7edf0  session: 0x105c7ef40 - 2022-03-13 11:08:20,925 - logic_logger - INFO
@@ -65,4 +66,4 @@ Rules Fired: - 2022-03-13 11:08:20,939 - logic_logger - INFO
   11. Derive OrderDetail.ShippedDate as Formula (2): row.Order.ShippedDate - 2022-03-13 11:08:20,940 - logic_logger - INFO
 
  - 2022-03-13 11:08:20,940 - logic_logger - INFO
-</pre>
+```
