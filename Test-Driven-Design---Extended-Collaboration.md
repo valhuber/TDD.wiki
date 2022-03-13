@@ -1,7 +1,7 @@
 Welcome to the TDD wiki!
 
 Test Results
-
+<pre>
 (venv) val@Vals-MacBook-Pro-16 behave % behave           
 Feature: Application Integration # features/api.feature:1
 
@@ -34,3 +34,4 @@ Feature: Place Order # features/place_order.feature:1
 14 steps passed, 0 failed, 0 skipped, 0 undefined
 Took 0m0.057s
 (venv) val@Vals-MacBook-Pro-16 behave % 
+</pre>
