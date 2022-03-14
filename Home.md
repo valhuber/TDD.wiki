@@ -1,4 +1,4 @@
-= Feature: Application Integration  
+# Feature: Application Integration  
   
   Scenario: GET Customer  
 &emsp;&emsp;    Given Customer Account: ALFKI  
