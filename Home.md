@@ -8,9 +8,9 @@
 <summary>Click to see Logic</summary>
 
 
-'''`
-*** here is the code ***
-'''
+```
+*** here is the code for T Customer ***
+```
 </details>
   
   Scenario: GET Department  
@@ -21,9 +21,9 @@
 <summary>Click to see Logic</summary>
 
 
-'''
-*** here is the code ***
-'''
+```
+*** here is the code for T Department ***
+```
 </details>
   
 # Feature: Place Order  
@@ -37,9 +37,9 @@
 <summary>Click to see Logic</summary>
 
 
-'''
-*** here is the code ***
-'''
+```
+*** here is the code for stom Service: add_order - good ***
+```
 </details>
   
   Scenario: Custom Service: add_order - bad  
