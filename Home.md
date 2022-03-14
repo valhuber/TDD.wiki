@@ -4,19 +4,43 @@
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When GET Customer API  
 &emsp;&emsp;    Then ALFKI retrieved  
+<details>
+<summary>Click to see Logic</summary>
+
+
+'''
+*** here is the code ***
+'''
+</details>
   
   Scenario: GET Department  
 &emsp;&emsp;    Given Department TBD  
 &emsp;&emsp;    When GET Department with SubDepartments API  
 &emsp;&emsp;    Then SubDepartments returned  
+<details>
+<summary>Click to see Logic</summary>
+
+
+'''
+*** here is the code ***
+'''
+</details>
   
-= Feature: Place Order  
+# Feature: Place Order  
   
   Scenario: Custom Service: add_order - good  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Good Order Placed  
 &emsp;&emsp;    Then Balance Adjusted (demo: chain up)  
 &emsp;&emsp;    Then Products Reordered  
+<details>
+<summary>Click to see Logic</summary>
+
+
+'''
+*** here is the code ***
+'''
+</details>
   
   Scenario: Custom Service: add_order - bad  
 &emsp;&emsp;    Given Customer Account: ALFKI  
