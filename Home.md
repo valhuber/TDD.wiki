@@ -10,7 +10,7 @@
 &emsp;&emsp;    When GET Customer API  
 &emsp;&emsp;    Then ALFKI retrieved  
 <details>
-<summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
+<summary>Tests - _and their logic_ are transparent.. click to see Logic</summary>
 
 
 ```
