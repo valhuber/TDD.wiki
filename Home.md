@@ -4,8 +4,7 @@
   
 &nbsp;
 &nbsp;
-##   Scenario: GET Customer          # features/api.feature:3
-
+## io: GET Customer
 &emsp;  Scenario: GET Customer  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When GET Customer API  
@@ -21,8 +20,7 @@
   
 &nbsp;
 &nbsp;
-##   Scenario: GET Department                      # features/api.feature:9
-
+## io: GET Department
 &emsp;  Scenario: GET Department  
 &emsp;&emsp;    Given Department TBD  
 &emsp;&emsp;    When GET Department with SubDepartments API  
@@ -42,8 +40,7 @@
   
 &nbsp;
 &nbsp;
-##   Scenario: Custom Service: add_order - good  # features/place_order.feature:3
-
+## io: Custom Service: add_order - good
 &emsp;  Scenario: Custom Service: add_order - good  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Good Order Placed  
@@ -60,8 +57,7 @@
   
 &nbsp;
 &nbsp;
-##   Scenario: Custom Service: add_order - bad   # features/place_order.feature:10
-
+## io: Custom Service: add_order - bad
 &emsp;  Scenario: Custom Service: add_order - bad  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order Placed with excessive quantity  
