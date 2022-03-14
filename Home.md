@@ -1,27 +1,27 @@
-Feature: Application Integration  
+= Feature: Application Integration  
   
-&emsp;  Scenario: GET Customer  
+  Scenario: GET Customer  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When GET Customer API  
-    Then ALFKI retrieved  
+&emsp;&emsp;    Then ALFKI retrieved  
   
-&emsp;  Scenario: GET Department  
+  Scenario: GET Department  
 &emsp;&emsp;    Given Department TBD  
 &emsp;&emsp;    When GET Department with SubDepartments API  
-    Then SubDepartments returned  
+&emsp;&emsp;    Then SubDepartments returned  
   
-Feature: Place Order  
+= Feature: Place Order  
   
-&emsp;  Scenario: Custom Service: add_order - good  
+  Scenario: Custom Service: add_order - good  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Good Order Placed  
-    Then Balance Adjusted (demo: chain up)  
-    Then Products Reordered  
+&emsp;&emsp;    Then Balance Adjusted (demo: chain up)  
+&emsp;&emsp;    Then Products Reordered  
   
-&emsp;  Scenario: Custom Service: add_order - bad  
+  Scenario: Custom Service: add_order - bad  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order Placed with excessive quantity  
-    Then Rejected per Credit Limit  
+&emsp;&emsp;    Then Rejected per Credit Limit  
       Assertion Failed: Error - "exceeds credit not in {  
           "errors": [  
               {  
