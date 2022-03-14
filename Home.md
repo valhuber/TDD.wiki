@@ -10,11 +10,11 @@
 &emsp;&emsp;    When GET Customer API  
 &emsp;&emsp;    Then ALFKI retrieved  
 <details>
-<summary>Click to see Logic</summary>
+<summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
 
 
 ```
-*** here is the code for io: GET Customer ***
+*** here is the logic for: GET Customer ***
 ```
 </details>
   
@@ -26,11 +26,11 @@
 &emsp;&emsp;    When GET Department with SubDepartments API  
 &emsp;&emsp;    Then SubDepartments returned  
 <details>
-<summary>Click to see Logic</summary>
+<summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
 
 
 ```
-*** here is the code for io: GET Department ***
+*** here is the logic for: GET Department ***
 ```
 </details>
   
@@ -47,11 +47,11 @@
 &emsp;&emsp;    Then Balance Adjusted (demo: chain up)  
 &emsp;&emsp;    Then Products Reordered  
 <details>
-<summary>Click to see Logic</summary>
+<summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
 
 
 ```
-*** here is the code for io: Custom Service: add_order - good ***
+*** here is the logic for: Custom Service: add_order - good ***
 ```
 </details>
   
@@ -62,27 +62,17 @@
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order Placed with excessive quantity  
 &emsp;&emsp;    Then Rejected per Credit Limit  
-      Assertion Failed: Error - "exceeds credit not in {  
-          "errors": [  
-              {  
-                  "title": "balance (22100.0000000000) exceeds credit (2300.0000000000)",  
-                  "detail": {  
-                      "model": "Customer"  
-                  },  
-                  "code": 2001  
-              }  
-          ]  
-      }  
+&emsp;&emsp;    Then And Test  
+<details>
+<summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
+
+
+```
+*** here is the logic for: Custom Service: add_order - bad ***
+```
+</details>
   
-      Captured stdout:  
-      one last thing by the way  
-  
-  
-  
-Failing scenarios:  
-  features/place_order.feature:10  Custom Service: add_order - bad  
-  
-1 feature passed, 1 failed, 0 skipped  
-3 scenarios passed, 1 failed, 0 skipped  
-12 steps passed, 1 failed, 0 skipped, 0 undefined  
-Took 0m0.036s  
+2 features passed, 0 failed, 0 skipped  
+4 scenarios passed, 0 failed, 0 skipped  
+14 steps passed, 0 failed, 0 skipped, 0 undefined  
+Took 0m0.061s  
