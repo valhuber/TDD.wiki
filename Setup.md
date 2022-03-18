@@ -1,5 +1,3 @@
-# Setup
-
 The usual (if cryptography fails, get a recent version of pip):
 ```
 python -m venv venv
