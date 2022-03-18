@@ -1,10 +1,11 @@
+# TDD Report
 &nbsp;
 &nbsp;
-# Feature: About Sample  
+## Feature: About Sample  
   
 &nbsp;
 &nbsp;
-## Scenario: Transaction Processing
+### Scenario: Transaction Processing
 &emsp;  Scenario: Transaction Processing  
 &emsp;&emsp;    Given Sample Database  
 &emsp;&emsp;    When Transactions are submitted  
