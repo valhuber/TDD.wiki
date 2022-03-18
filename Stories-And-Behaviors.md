@@ -39,3 +39,15 @@ Given Products with assigned reorder points
 When an OrderIsShipped
 Then ensure ProductsAreReordered iff the reorder points execeeds recomputed Units-Available
 ```
+
+
+
+&nbsp;&nbsp;
+
+# Example 1
+
+This diagram illustrates:
+1. A running TDD test
+2. Generating `behave/results` log files with rules trace and rule use
+
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/example-1.png?raw=true"></figure>
