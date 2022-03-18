@@ -19,3 +19,15 @@ Or, open a terminal window and:
 cd test/behave
 behave
 ```
+
+
+
+&nbsp;&nbsp;
+
+# Example 1
+
+This diagram illustrates:
+1. A running TDD test
+2. Generating `behave/results` log files with rules trace and rule use
+
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/example-1.png?raw=true"></figure>
