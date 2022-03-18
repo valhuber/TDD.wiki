@@ -1,9 +1,8 @@
 
-# Debugging Behave
 
 Basic (no IDE) procedure [noted here](https://921kiyo.com/debugging-the-Python-behave-test/).
 
-Better: uccessfully used [this procedure](https://github.com/behave/behave/issues/709).  Note the `debug_behave` launch configuration.
+Better: successfully used [this procedure](https://github.com/behave/behave/issues/709).  Note the `debug_behave` launch configuration.
 
 > Tip: using directory `behave` interferes with Python namespace, hence `api_logic_server_behave`
 
