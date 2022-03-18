@@ -1,4 +1,214 @@
-# TDD Report
+# TDD - Test Driven Dev, with Logic Traceability
+  
+
+  
+This project uses the sample app of [API Logic Server](https://github.com/valhuber/ApiLogicServer/blob/main/README.md) to explore:
+  
+
+  
+1. Using [TDD](http://dannorth.net/introducing-bdd/) to define Stories and their Behaviors (tests), using [behave](https://behave.readthedocs.io/en/stable/tutorial.html).
+  
+2. Behavior / Logic Tracing - identifying logic that implements a behavior
+  
+
+  
+&nbsp;&nbsp;
+  
+
+  
+# Setup
+  
+
+  
+The usual (if cryptography fails, get a recent version of pip):
+  
+```
+  
+python -m venv venv
+  
+source venv/bin/activate  # windows venv\Scripts\activate
+  
+pip install -r requirements.txt
+  
+```
+  
+The tests perform cascade delete operations.  You must alter the `models.py` file [as described here](https://github.com/valhuber/ApiLogicServer/wiki#edit-modelspy-referential-integrity-eg-sqlite).
+  
+
+  
+This should enable you to run launch configuration `ApiLogicServer`.
+  
+
+  
+To simplify debugging, this procedure is simpler:
+  
+1. Open and terminal window and `python api_logic_server_run.py`  # starts the server
+  
+2. Run Launch Configuration:
+  
+   * **Debug Behave Logic**
+  
+   * **Report Behave Logic**
+  
+
+  
+Or, open a terminal window and:
+  
+```
+  
+cd test/behave
+  
+behave
+  
+```
+  
+
+  
+&nbsp;&nbsp;
+  
+
+  
+# Stories and Behaviors
+  
+
+  
+From the TDD article
+  
+
+  
+## Story
+  
+```
+  
+As a [X]
+  
+I want [Y-feature]
+  
+so that [Z-benefit]
+  
+```
+  
+
+  
+### Place Order
+  
+```
+  
+As a Sales Manager,
+  
+I want Place Order services
+  
+So that I can check credit and reorder products
+  
+```
+  
+
+  
+
+  
+## Behavior (aka Scenario)
+  
+```
+  
+Given some initial context (the GIVEN),   ==> Class
+  
+   And other conditions,
+  
+When an EVENT occurs,                     ==> Class
+  
+Then ensure some OUTCOME,                 ==> Class
+  
+   And other outcomes.
+  
+```
+  
+
+  
+### Place Order > Check Credit
+  
+```
+  
+Given a CustomerAccount with an assigned credit limit,
+  
+When an OrderIsPlaced
+  
+Then ensure OrderAccepted if credit limit is not exceeded
+  
+And ensure OrderRejected if the credit limit is exceeded
+  
+```
+  
+### Place Order > Reorder Products
+  
+```
+  
+Given Products with assigned reorder points
+  
+When an OrderIsShipped
+  
+Then ensure ProductsAreReordered iff the reorder points execeeds recomputed Units-Available
+  
+```
+  
+
+  
+&nbsp;&nbsp;
+  
+
+  
+# Example 1
+  
+
+  
+This diagram illustrates:
+  
+1. A running TDD test
+  
+2. Generating `behave/results` log files with rules trace and rule use
+  
+
+  
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/example-1.png?raw=true"></figure>
+  
+
+  
+&nbsp;&nbsp;
+  
+
+  
+# Appendix - Debug behave tips
+  
+
+  
+Basic (no IDE) procedure [noted here](https://921kiyo.com/debugging-the-Python-behave-test/).
+  
+
+  
+Better: uccessfully used [this procedure](https://github.com/behave/behave/issues/709).  Note the `debug_behave` launch configuration.
+  
+
+  
+> Tip: using directory `behave` interferes with Python namespace, hence `api_logic_server_behave`
+  
+
+  
+Attempted VSCode using [this procedure](https://qxf2.com/blog/run-python-behave-from-visual-studio-code/); failing to debug:
+  
+
+  
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/debug-fails.png?raw=true"></figure>
+  
+
+  
+&nbsp;&nbsp;
+  
+
+
+&nbsp;
+&nbsp;
+
+
+TDD Report
 &nbsp;
 &nbsp;
 ## Feature: About Sample  
@@ -18,6 +228,7 @@
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Transaction Processing
 ```
 ```
@@ -50,11 +261,11 @@ Logic Bank - 21 rules loaded - 2022-03-17 19:24:04,656 - logic_logger - INFO
   
 &nbsp;
 &nbsp;
-# Feature: Application Integration  
+## Feature: Application Integration  
   
 &nbsp;
 &nbsp;
-## Scenario: GET Customer
+### Scenario: GET Customer
 &emsp;  Scenario: GET Customer  
 &emsp;&emsp;    Given Customer Account: VINET  
 &emsp;&emsp;    When GET Orders API  
@@ -63,7 +274,7 @@ unable to find LogicLog file: results_when/GET_Customer.log
   
 &nbsp;
 &nbsp;
-## Scenario: GET Department
+### Scenario: GET Department
 &emsp;  Scenario: GET Department  
 &emsp;&emsp;    Given Department 2  
 &emsp;&emsp;    When GET Department with SubDepartments API  
@@ -72,11 +283,11 @@ unable to find LogicLog file: results_when/GET_Department.log
   
 &nbsp;
 &nbsp;
-# Feature: Place Order  
+## Feature: Place Order  
   
 &nbsp;
 &nbsp;
-## Scenario: Good Order Custom Service
+### Scenario: Good Order Custom Service
 &emsp;  Scenario: Good Order Custom Service  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Good Order Placed  
@@ -91,6 +302,7 @@ unable to find LogicLog file: results_when/GET_Department.log
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Good Order Custom Service
 ```
   Customer  
@@ -129,7 +341,7 @@ Logic Phase:		COMMIT(session=0x107969790)   										 - 2022-03-17 19:24:04,803
   
 &nbsp;
 &nbsp;
-## Scenario: Bad Order Custom Service
+### Scenario: Bad Order Custom Service
 &emsp;  Scenario: Bad Order Custom Service  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order Placed with excessive quantity  
@@ -143,6 +355,7 @@ Logic Phase:		COMMIT(session=0x107969790)   										 - 2022-03-17 19:24:04,803
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Bad Order Custom Service
 ```
   Customer  
@@ -182,7 +395,7 @@ Logic Phase:		ROW LOGIC(session=0x10799fe20) (sqlalchemy before_flush)			 - 2022
   
 &nbsp;
 &nbsp;
-## Scenario: Alter Item Qty to exceed credit
+### Scenario: Alter Item Qty to exceed credit
 &emsp;  Scenario: Alter Item Qty to exceed credit  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order Detail Quantity altered very high  
@@ -196,6 +409,7 @@ Logic Phase:		ROW LOGIC(session=0x10799fe20) (sqlalchemy before_flush)			 - 2022
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Alter Item Qty to exceed credit
 ```
   Customer  
@@ -231,7 +445,7 @@ Logic Phase:		ROW LOGIC(session=0x1079c2ac0) (sqlalchemy before_flush)			 - 2022
   
 &nbsp;
 &nbsp;
-## Scenario: Alter Required Date - adjust logic pruned
+### Scenario: Alter Required Date - adjust logic pruned
 &emsp;  Scenario: Alter Required Date - adjust logic pruned  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order RequiredDate altered (2013-10-13)  
@@ -244,6 +458,7 @@ Logic Phase:		ROW LOGIC(session=0x1079c2ac0) (sqlalchemy before_flush)			 - 2022
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Alter Required Date - adjust logic pruned
 ```
   Customer  
@@ -268,7 +483,7 @@ Logic Phase:		COMMIT(session=0x1079aab20)   										 - 2022-03-17 19:24:04,919
   
 &nbsp;
 &nbsp;
-## Scenario: Set Shipped - adjust logic reuse
+### Scenario: Set Shipped - adjust logic reuse
 &emsp;  Scenario: Set Shipped - adjust logic reuse  
 &emsp;&emsp;    Given Customer Account: ALFKI  
 &emsp;&emsp;    When Order ShippedDate altered (2013-10-13)  
@@ -281,6 +496,7 @@ Logic Phase:		COMMIT(session=0x1079aab20)   										 - 2022-03-17 19:24:04,919
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Set Shipped - adjust logic reuse
 ```
   Customer  
@@ -328,7 +544,7 @@ Logic Phase:		COMMIT(session=0x1079972b0)   										 - 2022-03-17 19:24:04,981
   
 &nbsp;
 &nbsp;
-## Scenario: Reset Shipped - adjust logic reuse
+### Scenario: Reset Shipped - adjust logic reuse
 &emsp;  Scenario: Reset Shipped - adjust logic reuse  
 &emsp;&emsp;    Given Shipped Order  
 &emsp;&emsp;    When Order ShippedDate set to None  
@@ -341,6 +557,7 @@ Logic Phase:		COMMIT(session=0x1079972b0)   										 - 2022-03-17 19:24:04,981
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Reset Shipped - adjust logic reuse
 ```
   Customer  
@@ -388,11 +605,11 @@ Logic Phase:		COMMIT(session=0x1078dffd0)   										 - 2022-03-17 19:24:05,046
   
 &nbsp;
 &nbsp;
-# Feature: Salary Change  
+## Feature: Salary Change  
   
 &nbsp;
 &nbsp;
-## Scenario: Audit Salary Change
+### Scenario: Audit Salary Change
 &emsp;  Scenario: Audit Salary Change  
 &emsp;&emsp;    Given Customer Account: VINET  
 &emsp;&emsp;    When Patch Salary to 200k  
@@ -405,6 +622,7 @@ Logic Phase:		COMMIT(session=0x1078dffd0)   										 - 2022-03-17 19:24:05,046
 &nbsp;
 
 
+TDD Report
 **Rules Used** in Scenario: Audit Salary Change
 ```
   Employee  
