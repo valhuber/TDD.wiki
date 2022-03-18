@@ -11,10 +11,7 @@
 &emsp;&emsp;    Then Enforce business policies with Logic (rules + code)  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Transaction Processing
 ```
 ```
@@ -82,10 +79,7 @@ unable to find LogicLog file: results_when/GET_Department.log
 &emsp;&emsp;    Then Logic adjusts aggregates down on delete order  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Good Order Custom Service
 ```
   Customer  
@@ -175,10 +169,7 @@ Logic Phase:		COMMIT(session=0x10bf01b80)   										 - 2022-03-17 19:07:01,717
 &emsp;&emsp;    Then exceeds credit in response  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Bad Order Custom Service
 ```
   Customer  
@@ -226,10 +217,7 @@ Logic Phase:		ROW LOGIC(session=0x10bf01df0) (sqlalchemy before_flush)			 - 2022
 &emsp;&emsp;    Then exceeds credit in response  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Alter Item Qty to exceed credit
 ```
   Customer  
@@ -272,10 +260,7 @@ Logic Phase:		ROW LOGIC(session=0x10bf01790) (sqlalchemy before_flush)			 - 2022
 &emsp;&emsp;    Then Balance not adjusted  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Alter Required Date - adjust logic pruned
 ```
   Customer  
@@ -307,10 +292,7 @@ Logic Phase:		COMMIT(session=0x10bf08460)   										 - 2022-03-17 19:07:01,874
 &emsp;&emsp;    Then Balance reduced 1086  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Set Shipped - adjust logic reuse
 ```
   Customer  
@@ -365,10 +347,7 @@ Logic Phase:		COMMIT(session=0x10bf01fd0)   										 - 2022-03-17 19:07:01,934
 &emsp;&emsp;    Then Logic adjusts Balance by -1086  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Reset Shipped - adjust logic reuse
 ```
   Customer  
@@ -427,10 +406,7 @@ Logic Phase:		COMMIT(session=0x10bf08490)   										 - 2022-03-17 19:07:01,994
 &emsp;&emsp;    Then Salary_audit row created  
 <details>
 <summary>Tests - *and their logic* are transparent.. click to see Logic</summary>
-
-
-
-
+&nbsp;
 **Rules Used** in scenaro: Audit Salary Change
 ```
   Employee  
