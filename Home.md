@@ -150,7 +150,7 @@ So, API Logic Server provides Logic Automation, where logic is implemented as:
 
 So, [instead of several hundred lines of code](https://github.com/valhuber/LogicBank/wiki/by-code), we declared 21 rules [(more details here)](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#logic).  Rules are entered in Python, with code completion.  5 key rules are shown below:
 
-<figure><img src="https://github.com/valhuber/ApiLogicServer/raw/main/images/docker/VSCode/nw-readme/declare-logic.png"></figure>
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/declare-logic.png"></figure>
 
 Unlike manual code, logic is 
 * **automatically reused** - it is enforced as part of the API, so automatically shared across *all* screens and services.
