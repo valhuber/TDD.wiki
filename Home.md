@@ -1,42 +1,3 @@
-# Table of Contents
-
-* [Automation: Agile, TDD Process](#automation-agile-tdd-process)
-* [Sample Project](#sample-project)
-      * [Verify Installation](#verify-installation)
-* [Process Overview](#process-overview)
-   * [1. Create Api Logic Project](#1-create-api-logic-project)
-         * [1a. Creates Admin App](#1a-creates-admin-app)
-         * [1b. And <strong>API</strong>](#1b-and-api)
-   * [2. Collaborate using <strong>Admin App</strong>](#2-collaborate-using-admin-app)
-         * [2a. Iterate Data Model](#2a-iterate-data-model)
-         * [2b. Uncover TDD Scenarios](#2b-uncover-tdd-scenarios)
-   * [3. Define Scenarios in Behave](#3-define-scenarios-in-behave)
-      * [3a. Add Custom Service](#3a-add-custom-service)
-   * [4. Logic Specification](#4-logic-specification)
-   * [5. Declare Logic: 21 rules](#5-declare-logic-21-rules)
-   * [6. Code/Run TDD Tests](#6-coderun-tdd-tests)
-   * [7. <strong>Create TDD/Logic Reports</strong>](#7-create-tddlogic-reports)
-         * [Working with TDD](#working-with-tdd)
-* [Business Agility](#business-agility)
-      * [Increased Transparency: TDD Report, <em>with logic</em>](#increased-transparency-tdd-report-with-logic)
-* [TDD Report](#tdd-report)
-   * [Feature: About Sample](#feature-about-sample)
-      * [Scenario: Transaction Processing](#scenario-transaction-processing)
-   * [Feature: Application Integration](#feature-application-integration)
-      * [Scenario: GET Customer](#scenario-get-customer)
-      * [Scenario: GET Department](#scenario-get-department)
-   * [Feature: Place Order](#feature-place-order)
-      * [Scenario: Good Order Custom Service](#scenario-good-order-custom-service)
-      * [Scenario: Bad Order Custom Service](#scenario-bad-order-custom-service)
-      * [Scenario: Alter Item Qty to exceed credit](#scenario-alter-item-qty-to-exceed-credit)
-      * [Scenario: Alter Required Date - adjust logic pruned](#scenario-alter-required-date---adjust-logic-pruned)
-      * [Scenario: Set Shipped - adjust logic reuse](#scenario-set-shipped---adjust-logic-reuse)
-      * [Scenario: Reset Shipped - adjust logic reuse](#scenario-reset-shipped---adjust-logic-reuse)
-   * [Feature: Salary Change](#feature-salary-change)
-      * [Scenario: Audit Salary Change](#scenario-audit-salary-change)
-
-
-
 # Automation: Agile, TDD Process
 
 This project uses the sample app of [API Logic Server](https://github.com/valhuber/ApiLogicServer/blob/main/README.md) to illustrate:
@@ -48,6 +9,7 @@ This project uses the sample app of [API Logic Server](https://github.com/valhub
 1. **Transparent TDD Testing:** using [behave](https://behave.readthedocs.io/en/stable/tutorial.html) (a [TDD](http://dannorth.net/introducing-bdd/) framework) for defining systems, to promote Agile collaboration with business users.  You define Features (aka Stories) and Scenarios (aka tests) in `behave`, with underlying Python test implementations.
 
 2. **Transparent Test / Logic Tracing:** further promote Agile collaboration, by making logic transparent and integrated with Testing, in this generated `readme.md` (see the [TDD Report,](#tdd-report) at end).
+
   
 &nbsp;&nbsp;
 
@@ -68,7 +30,6 @@ You can confirm its working by installing and running [as described here](https:
 # Process Overview
 
 The created project provides the User Interface and API described below, and implements the transactional logic described in the [TDD Report](#tdd-report).  It was created, customized and tested as described in the subsections below.
-
 
 <figure><img src="https://github.com/valhuber/TDD/blob/main/images/TDD-process.png"></figure>
 
@@ -151,14 +112,13 @@ User Interfaces also spark insight about the Features ("Place Order") and Scenar
 
 TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  For example:
 
-< Figure TBD >
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/scenario.png"></figure>
 
 &nbsp;&nbsp;
 
-### 3a. Add Custom Service
+### Add Custom Service
 
-10 lines of Python (`api/customize_api.py`)
-Next, we defined a custom service to add an order and it's Order Details, as [described here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
+While the autmatically API is a great start, you may uncover a need for a custom service.  This is easy to add - 10 lines of Python (`api/customize_api.py`) - since the logic (discussed below) is enforced by the underlying data access.  For details, [see here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
 
 &nbsp;&nbsp;
 
@@ -166,9 +126,12 @@ Next, we defined a custom service to add an order and it's Order Details, as [de
 
  ("cocktail napkin")
 
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/logic-spec.png"></figure>
+  
+
 &nbsp;&nbsp;
 
-## 5. Declare Logic: 21 rules
+## 5. Declare Logic: same as spec
 
 Business Logic is the heart of the system, enforcing our business policies.  These consist of multi-table constraints and derivations, and actions such as sending email and messages.  A core TDD objective is to define and test such behavior.
 
@@ -282,6 +245,20 @@ This project illustrates you can extract the logic from the Logic Log, and inser
 # TDD Report
 &nbsp;
 &nbsp;
+   * [Feature: About Sample](#feature-about-sample)
+      * [Scenario: Transaction Processing](#scenario-transaction-processing)
+   * [Feature: Application Integration](#feature-application-integration)
+      * [Scenario: GET Customer](#scenario-get-customer)
+      * [Scenario: GET Department](#scenario-get-department)
+   * [Feature: Place Order](#feature-place-order)
+      * [Scenario: Good Order Custom Service](#scenario-good-order-custom-service)
+      * [Scenario: Bad Order Custom Service](#scenario-bad-order-custom-service)
+      * [Scenario: Alter Item Qty to exceed credit](#scenario-alter-item-qty-to-exceed-credit)
+      * [Scenario: Alter Required Date - adjust logic pruned](#scenario-alter-required-date---adjust-logic-pruned)
+      * [Scenario: Set Shipped - adjust logic reuse](#scenario-set-shipped---adjust-logic-reuse)
+      * [Scenario: Reset Shipped - adjust logic reuse](#scenario-reset-shipped---adjust-logic-reuse)
+   * [Feature: Salary Change](#feature-salary-change)
+      * [Scenario: Audit Salary Change](#scenario-audit-salary-change)
 ## Feature: About Sample  
   
 &nbsp;
