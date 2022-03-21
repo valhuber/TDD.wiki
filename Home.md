@@ -82,19 +82,29 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 #### 2a. Revise Data Model, rebuild
 
-#### 2b. Uncover Features and Scenarios
 &nbsp;&nbsp;
+
+
+#### 2b. Uncover Features and Scenarios
 
 &nbsp;&nbsp;
 
 ## 3. Define Scenarios in Behave
 
+(e.g., `place_order.feature`)
+
+TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  See the example above.
+
+&nbsp;&nbsp;
+&nbsp;&nbsp;
+
 ## 4. Logic Specification
 
  ("cocktail napkin")
 
-## 5. Declare Logic
+&nbsp;&nbsp;
 
+## 5. Declare Logic
 
 &nbsp;&nbsp;
 
@@ -136,7 +146,7 @@ Next, we defined a custom service to add an order and it's Order Details, as [de
 
 &nbsp;&nbsp;
 
-## 6. Define and Run TDD Tests
+## 6. Code/Run TDD Tests
 
 Define and Run TDD Tests as shown below:
 
@@ -146,21 +156,11 @@ For more on TDD, [see here](https://github.com/valhuber/TDD/wiki/Stories-And-Beh
 
 &nbsp;&nbsp;
 
-#### 3a. **Define Tests** (e.g., `place_order.feature`)
-
-TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  See the example above.
-
-&nbsp;&nbsp;
-
-#### 3b. **Implement Tests** (e.g., `place_order.py`)
+ (e.g., `place_order.py`)
 
 Implement the actual tests in Python, using annotations to match tests and implementations.  In this project, the implementation is basically calling APIs to get old data, run transactions, and check results.
 
-The rules fire as transactions are run, and produce [Logic Log output](https://github.com/valhuber/ApiLogicServer/wiki/Logic:-Rules-plus-Python#debugging).  The highlighted code on lines 50-51 signals that the Logic Log should be directed to files in `results_when`.  These are later used in Report Behave Logic, described below.
-
-&nbsp;&nbsp;
-
-#### 3c. **Run Tests,** using Launch Configuration: `Debug Behave Logic`
+The rules fire as transactions are run, and produce [Logic Log output](https://github.com/valhuber/ApiLogicServer/wiki/Logic:-Rules-plus-Python#debugging).  The highlighted code on lines 50-51 signals that the Logic Log should be directed to files in `results_when`.  These are later used in Report Behave Logic, described below. 
 
 With the server started, run your tests using Launch Configuration `Debug Behave Logic`.  It creates the following files:
 1. `test/api_logic_server_behave/behave.log`
@@ -171,7 +171,7 @@ With the server started, run your tests using Launch Configuration `Debug Behave
 
 &nbsp;&nbsp;
 
-#### 3d. **Create TDD/Logic Reports,** using Launch Configuration: `Report Behave Logic`
+## 7. **Create TDD/Logic Reports**
 
 Run Launch Configuration `Report Behave Logic` to create `report_behave_logic.md`.  
 
