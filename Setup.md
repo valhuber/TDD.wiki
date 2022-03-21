@@ -64,3 +64,15 @@ The tests perform cascade delete operations.  The `models.py` file was altered [
 >  Key Take-away: instead of weeks of effort, you have an Admin App and API, ready for business user collaboration.
 
 &nbsp;&nbsp;
+
+# TOC Generation
+
+You can generate a github toc:
+
+1. [Install this](https://github.com/ekalinin/github-markdown-toc?msclkid=24c30cd2a92111ecbe3b66f6ed11f3d7)
+2. Run like this:
+
+```
+cd TDD
+./gh-md-toc readme.md
+```
