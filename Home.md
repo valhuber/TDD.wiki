@@ -52,7 +52,7 @@ ApiLogicServer create-and-run --project_name=/localhost/ApiLogicProject --db_url
 
 &nbsp;&nbsp;
 
-#### 1a. Creates **Admin App**
+#### Creates **Admin App**
 
 The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
 
@@ -69,7 +69,7 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 &nbsp;&nbsp;
 
-#### 1b. Also creates **API**
+#### Also creates **API**
 
 It is not difficult to create a single endpoint API.  The problem is that it's quite a bit more work to create an endpoint for each table, with support for related data, pagination, filtering and sorting.
 
