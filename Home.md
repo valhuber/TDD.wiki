@@ -26,7 +26,8 @@ This is the sample project from API Logic Server, based on the Northwind databas
 
 The created project provides the User Interface and API described below, and implements the transactional logic described in the [TDD Report](#tdd-report).  It was created, customized and tested as described in the subsections below.
 
-<figure><img src="https://github.com/valhuber/TDD/blob/main/images/TDD-process.png?raw=true"></figure>
+
+<figure><img src="https://github.com/valhuber/TDD/blob/main/images/TDD-process.png"></figure>
 
 &nbsp;&nbsp;
 
