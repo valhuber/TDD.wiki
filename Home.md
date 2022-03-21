@@ -87,6 +87,7 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 #### 2b. Uncover Features and Scenarios
 
+
 &nbsp;&nbsp;
 
 ## 3. Define Scenarios in Behave
@@ -96,6 +97,12 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  See the example above.
 
 &nbsp;&nbsp;
+
+### 3a. Add Custom Service: 10 lines Python
+
+10 lines of Python (`api/customize_api.py`)
+Next, we defined a custom service to add an order and it's Order Details, as [described here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
+
 &nbsp;&nbsp;
 
 ## 4. Logic Specification
@@ -104,11 +111,7 @@ TDD is designed for business use collaboration by making Features and Scenarios 
 
 &nbsp;&nbsp;
 
-## 5. Declare Logic
-
-&nbsp;&nbsp;
-
-#### 5a. Add Logic: 21 rules (`logic/declare_logic.py`) - not hundreds of lines of code
+## 5. Declare Logic: 21 rules
 
 Business Logic is the heart of the system, enforcing our business policies.  These consist of multi-table constraints and derivations, and actions such as sending email and messages.  A core TDD objective is to define and test such behavior.
 
@@ -138,11 +141,6 @@ Unlike manual code, logic is
 &nbsp;&nbsp;
 
 >  Key Take-away: logic spreadsheet-like rules can dramatically reduce the effort for backend logic, and make it transparent
-
-&nbsp;&nbsp;
-
-### 2b. Add Custom Service: 10 lines of Python (`api/customize_api.py`)
-Next, we defined a custom service to add an order and it's Order Details, as [described here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
 
 &nbsp;&nbsp;
 
