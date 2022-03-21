@@ -64,7 +64,7 @@ The [created project is customizable,](https://github.com/valhuber/ApiLogicServe
 
 &nbsp;&nbsp;
 
-## 2. Collaborate with the **Admin App**
+## 2. Collaborate using **Admin App**
 
 The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
 
