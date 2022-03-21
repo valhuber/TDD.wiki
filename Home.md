@@ -31,9 +31,10 @@ The created project provides the User Interface and API described below, and imp
 
 &nbsp;&nbsp;
 
-## 1. Create project with API Logic Server from preliminary database design
+## 1. Create Api Logic Project
 
 API Logic Server is used once you have a preliminary database design.  Use your existing procedures.  Include at least minimal test data.
+
 
 Then (presuming API Logic Server [is installed](https://github.com/valhuber/ApiLogicServer/blob/main/README.md)), create the project with this command, using `venv` based installs:
 
@@ -63,7 +64,7 @@ The [created project is customizable,](https://github.com/valhuber/ApiLogicServe
 
 &nbsp;&nbsp;
 
-## 2. Collaborate using the **Admin App**
+## 2. Collaborate with the **Admin App**
 
 The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
 
@@ -86,9 +87,11 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 &nbsp;&nbsp;
 
-## 3. Define Features, Scenarios in Behave
+## 3. Define Scenarios in Behave
 
-## 4. Logic Specification ("cocktail napkin")
+## 4. Logic Specification
+
+ ("cocktail napkin")
 
 ## 5. Declare Logic
 
