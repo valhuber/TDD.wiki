@@ -37,8 +37,7 @@ The created project provides the User Interface and API described below, and imp
 
 ## 1. Create Api Logic Project
 
-API Logic Server is used once you have a preliminary database design.  Use your existing procedures.  Include at least minimal test data.
-
+API Logic Server is used once you have a preliminary database design.  Use your existing procedures for database design.  Include at least minimal test data.
 
 Then (presuming API Logic Server [is installed](https://github.com/valhuber/ApiLogicServer/blob/main/README.md)), create the project with this command, using `venv` based installs:
 
@@ -53,15 +52,15 @@ ApiLogicServer create-and-run --project_name=/localhost/ApiLogicProject --db_url
 
 &nbsp;&nbsp;
 
-#### 1a. Creates Admin App
+#### 1a. Creates **Admin App**
 
 The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
 
 Ideally, User Interface creation would be automatic.
 
-So, API Logic Server creates first-cut screens, automatically from the data model.  
+So, the API Logic Server `create` command above builds first-cut screens, automatically from the data model.  
 
-The app shown below [(more detail here)](https://github.com/valhuber/ApiLogicServer#admin-app-multi-page-multi-table-automatic-joins) is suitable for initial business user collaboration to confirm the data model structure, and basic _back office_ data maintenance.
+The app shown below [(more detail here)](https://github.com/valhuber/ApiLogicServer#admin-app-multi-page-multi-table-automatic-joins) is suitable for initial _business user collaboration_ (further discussed below), and basic _back office_ data maintenance.
 
 You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-customization) by editing a simple `yaml`file (e.g, field captions, ordering etc.)
 
@@ -76,17 +75,15 @@ It is not difficult to create a single endpoint API.  The problem is that it's q
 
 Ideally, API creation would be automatic.
 
-So, API Logic Server creates such an API instantly, suitable for application integration, and creating custom User Interfaces.  The API enforces the business logic described below.
+So, the API Logic Server `create` command above builds such an API instantly, suitable for _application integration_, and creating _custom User Interfaces_.  The API enforces the business logic described below.
 
 The [created project is customizable,](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#customize-and-debug) using a standard IDE.
-
 
 &nbsp;&nbsp;
 
 ## 2. Collaborate using **Admin App**
 
-As noted above, running screens are an excellent way to engage business user collaboration and ensure the 
-system meets actual user needs.  Such collaboration typically leads in two important directions, as described below.
+As noted above, running screens are an excellent way to engage business user collaboration and ensure the system meets actual user needs.  Such collaboration typically leads in two important directions, as described below.
 
 &nbsp;&nbsp;
 
@@ -101,16 +98,16 @@ In a conventional system, this would mean revising the API and App.  However, si
 
 #### 2b. Uncover TDD Scenarios
 
-User Interfaces also spark insight about the Features ("Place Order") and Scenarios ("Check Credit"): _"When the customer places an order, we need to reject it if it exceeds the credit limit:._
+User Interfaces also spark insight about the Features ("Place Order") and Scenarios ("Check Credit"): _"When the customer places an order, we need to reject it if it exceeds the credit limit:._  Capture these as described below.
 
 
 &nbsp;&nbsp;
 
 ## 3. Define Scenarios in Behave
 
-(e.g., `place_order.feature`)
+TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.
 
-TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  For example:
+For example, see the `place_order.feature`, as tested by the `Bad Order: Custom Service` Scenario, below.
 
 <figure><img src="https://github.com/valhuber/TDD/blob/main/images/scenario.png?raw=true"></figure>
 
@@ -118,20 +115,20 @@ TDD is designed for business use collaboration by making Features and Scenarios 
 
 ### Add Custom Service
 
-While the autmatically API is a great start, you may uncover a need for a custom service.  This is easy to add - 10 lines of Python (`api/customize_api.py`) - since the logic (discussed below) is enforced by the underlying data access.  For details, [see here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
+While the automatically-created API is a great start, you may uncover a need for a custom service.  This is easy to add - it's only about 10 lines of Python (`api/customize_api.py`), since the logic (discussed below) is enforced by the underlying data access.  For details, [see here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
 
 &nbsp;&nbsp;
 
 ## 4. Logic Specification
 
- ("cocktail napkin")
+We now choose a scenario (e.g, `Bad Order`), and engage business users for a clear understanding of _check credit_.  This follows a familiar step-wise definition of terms, which we capture in text as shown below.
 
 <figure><img src="https://github.com/valhuber/TDD/blob/main/images/logic-spec.png?raw=true"></figure>
   
 
 &nbsp;&nbsp;
 
-## 5. Declare Logic: same as spec
+## 5. Declare Logic (same as spec!)
 
 Business Logic is the heart of the system, enforcing our business policies.  These consist of multi-table constraints and derivations, and actions such as sending email and messages.  A core TDD objective is to define and test such behavior.
 
