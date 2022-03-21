@@ -22,7 +22,7 @@ This is the sample project from API Logic Server, based on the Northwind databas
 
 &nbsp;&nbsp;
 
-# Project Creation Process
+# Process Overview
 
 The created project provides the User Interface and API described below, and implements the transactional logic described in the [TDD Report](#tdd-report).  It was created, customized and tested as described in the subsections below.
 
@@ -47,10 +47,21 @@ or, like this, using docker-based installs:
 ApiLogicServer create-and-run --project_name=/localhost/ApiLogicProject --db_url=
 ```
 
-
 &nbsp;&nbsp;
 
 #### 1a. Creates Admin App
+
+The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
+
+Ideally, User Interface creation would be automatic.
+
+So, API Logic Server creates first-cut screens, automatically from the data model.  
+
+The app shown below [(more detail here)](https://github.com/valhuber/ApiLogicServer#admin-app-multi-page-multi-table-automatic-joins) is suitable for initial business user collaboration to confirm the data model structure, and basic _back office_ data maintenance.
+
+You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-customization) by editing a simple `yaml`file (e.g, field captions, ordering etc.)
+
+<figure><img src="https://github.com/valhuber/ApiLogicServer/wiki/images/ui-admin/run-admin-app.png?raw=true"></figure>
 
 
 &nbsp;&nbsp;
@@ -70,26 +81,23 @@ The [created project is customizable,](https://github.com/valhuber/ApiLogicServe
 
 ## 2. Collaborate using **Admin App**
 
-The Agile objective of collaboration is typically best-served with _running_ screens.  The problem is, it takes quite a long time to create the API and screens to reach this point.  And this work can be wasted if there were misunderstandings.
-
-Ideally, User Interface creation would be automatic.
-
-So, API Logic Server creates first-cut screens, automatically from the data model.  It is based on the automatically created API.
-
-The app shown below [(more detail here)](https://github.com/valhuber/ApiLogicServer#admin-app-multi-page-multi-table-automatic-joins) is suitable for initial business user collaboration to confirm the data model structure, and basic _back office_ data maintenance.
-
-You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-customization) by editing a simple `yaml`file (e.g, field captions, ordering etc.)
-
-<figure><img src="https://github.com/valhuber/ApiLogicServer/wiki/images/ui-admin/run-admin-app.png?raw=true"></figure>
+As noted above, running screens are an excellent way to engage business user collaboration and ensure the 
+system meets actual user needs.  Such collaboration typically leads in two important directions, as described below.
 
 &nbsp;&nbsp;
 
-#### 2a. Revise Data Model
+#### 2a. Iterate Data Model
+
+You may discover that the data model is incorrect (_"Wait!  Customers have multiple addresses!!"_).  
+
+In a conventional system, this would mean revising the API and App.  However, since these are created instantly through automation, such iterations are trivial.
 
 &nbsp;&nbsp;
 
 
 #### 2b. Uncover TDD Scenarios
+
+User Interfaces also spark insight about the Features ("Place Order") and Scenarios ("Check Credit"): _"When the customer places an order, we need to reject it if it exceeds the credit limit:._
 
 
 &nbsp;&nbsp;
@@ -98,7 +106,9 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 (e.g., `place_order.feature`)
 
-TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  See the example above.
+TDD is designed for business use collaboration by making Features and Scenarios transparent.  So, the start of Behave is to define one or more `.feature` files.  For example:
+
+< Figure TBD >
 
 &nbsp;&nbsp;
 
