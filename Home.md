@@ -137,7 +137,7 @@ It's generally accepted that such domain-specific logic _must_ require domain-sp
 * **opaque** to business users
 * **painful to maintain** - it's no secret that developers hate maintenance, since it's less coding than the "archaeology" of first understanding existing code to understand where to insert the new logic
 
-Ideally, we could capture TDD requirements as executable statements.
+Ideally, our _logic specification is executable._
 
 So, API Logic Server provides Logic Automation, where logic is implemented as:
 
@@ -145,14 +145,16 @@ So, API Logic Server provides Logic Automation, where logic is implemented as:
 
 * Python, to implement logic not addressed in rules such as sending email or messages
 
-So, [instead of several hundred lines of code](https://github.com/valhuber/LogicBank/wiki/by-code), we declared 21 rules [(more details here)](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#logic).  Rules are entered in Python, with code completion.  5 key rules are shown below:
+So, [instead of several hundred lines of code](https://github.com/valhuber/LogicBank/wiki/by-code), we declared 5 rules [(more details here)](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#logic).  
+
+Rules are entered in Python, with code completion.  5 key rules are shown below.  Oserve how they exactly correspond to our specification, and are executable by the API Logic Server rules engine:
 
 <figure><img src="https://github.com/valhuber/TDD/blob/main/images/declare-logic.png?raw=true"></figure>
 
-Unlike manual code, logic is 
+Unlike manual code, logic is ***declarative:***
 * **automatically reused** - it is enforced as part of the API, so automatically shared across *all* screens and services.
 * **automatically ordered** - maintenance is simply altering the rules; the system computes their execution order by automatically discovering their dependencies.  No more archaeology.
-* **transparent** - business users can read the spreadsheet-like rules.
+* **transparent** - business users can read the spreadsheet-like rules.  We'll exploit this in the TDD Report, described below.
 
 
 &nbsp;&nbsp;
@@ -161,25 +163,26 @@ Unlike manual code, logic is
 
 &nbsp;&nbsp;
 
-## 6. Code/Run TDD Tests
+## 6. Code/Run TDD Scenarios
 
-Define and Run TDD Tests as shown below:
+Implement the actual scenarios (tests) in Python (`place_order.tdd`), using annotations (`when`) to match scenarios and implementations.  In this project, the implementation is basically calling APIs to get old data, run transactions, and check results.
 
 <figure><img src="https://github.com/valhuber/TDD/blob/main/images/TDD-ide.png?raw=true"></figure>
 
 For more on TDD, [see here](https://github.com/valhuber/TDD/wiki/Stories-And-Behaviors).
 
-&nbsp;&nbsp;
+Execute the tests using the pre-supplied Launch Configurations (shown at the bottom):
 
- (e.g., `place_order.py`)
+1. Run Launch Configuration `API Logic Server` 
+1. Run Launch Configuration `Debug Behave Logic` 
 
-Implement the actual tests in Python, using annotations to match tests and implementations.  In this project, the implementation is basically calling APIs to get old data, run transactions, and check results.
-
-The rules fire as transactions are run, and produce [Logic Log output](https://github.com/valhuber/ApiLogicServer/wiki/Logic:-Rules-plus-Python#debugging).  The highlighted code on lines 50-51 signals that the Logic Log should be directed to files in `results_when`.  These are later used in Report Behave Logic, described below. 
-
-With the server started, run your tests using Launch Configuration `Debug Behave Logic`.  It creates the following files:
-1. `test/api_logic_server_behave/behave.log`
-2. `results_when/<scenario-name>.log` (one for each scenario)
+The rules fire as transactions are run, and produce files later used in Report Behave Logic (described below): 
+1. `test/api_logic_server_behave/behave.log` - summarizes test success / failure
+2. `api_logic_server_behave/Bad_Order_Custom_Service.log` - [Logic Log output](https://github.com/valhuber/ApiLogicServer/wiki/Logic:-Rules-plus-Python#debugging).
+   * The code on line 121 signals the name of Logic Log
+   * Note the Logic Log actually consists of 2 logs:
+      * The first shows each rule firing, including complete old/new row values, with indentation for multi-table chaining
+      * The "Rules Fired" summarizes which rules actually fired, representing a _confirmation of our Logic Specification_
 
 >  You can use the debugger to stop in a test and verify results
 
