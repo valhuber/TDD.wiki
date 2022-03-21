@@ -89,7 +89,7 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 &nbsp;&nbsp;
 
 
-#### 2b. Uncover Features, Scenarios
+#### 2b. Uncover TDD Scenarios
 
 
 &nbsp;&nbsp;
@@ -102,7 +102,7 @@ TDD is designed for business use collaboration by making Features and Scenarios 
 
 &nbsp;&nbsp;
 
-### 3a. Add Custom Service: 10 lines Python
+### 3a. Add Custom Service
 
 10 lines of Python (`api/customize_api.py`)
 Next, we defined a custom service to add an order and it's Order Details, as [described here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
