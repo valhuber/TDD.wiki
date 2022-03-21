@@ -98,7 +98,7 @@ In a conventional system, this would mean revising the API and App.  However, si
 
 #### 2b. Uncover TDD Scenarios
 
-User Interfaces also spark insight about the Features ("Place Order") and Scenarios ("Check Credit"): _"When the customer places an order, we need to reject it if it exceeds the credit limit:._  Capture these as described below.
+User Interfaces also spark insight about the Features ("Place Order") and Scenarios ("Check Credit"): _"When the customer places an order, we need to reject it if it exceeds the credit limit"._  Capture these as described below.
 
 
 &nbsp;&nbsp;
@@ -210,11 +210,6 @@ To run it, use Launch Configuration `Report Behave Logic`:
 &nbsp;&nbsp;
 
 >  Key Take-away: TDD makes *requirements and tests* transparent; rules make your *logic* transparent; combine them both into the [**TDD Report.**](#tdd-report)
-
-&nbsp;&nbsp;
-
-#### Working with TDD
-For more information, see [Working with Behave.](https://github.com/valhuber/TDD/wiki/Working-With-Behave)
 
 &nbsp;&nbsp;
 
