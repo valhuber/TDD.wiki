@@ -6,9 +6,11 @@ This project uses the sample app of [API Logic Server](https://github.com/valhub
 
 1. **Logic Automation:** using spreadsheet-like rules to dramatically reduce backend code, and make logic transparent to the team.
 
-1. **Transparent TDD Testing:** using [behave](https://behave.readthedocs.io/en/stable/tutorial.html) (a [TDD](http://dannorth.net/introducing-bdd/) framework) for defining systems, to promote Agile collaboration with business users.  You define Features (aka Stories) and Scenarios (aka tests) in `behave`, with underlying Python test implementations.
+1. **Transparent TDD Testing:** using [behave](https://behave.readthedocs.io/en/stable/tutorial.html) (a [Test Driven Development - **TDD**](http://dannorth.net/introducing-bdd/) framework) for defining systems, to promote Agile collaboration with business users.  You define Features (aka Stories) and Scenarios (aka tests) in `behave`, with underlying Python test implementations.
 
-2. **Transparent Test / Logic Tracing:** further promote Agile collaboration, by making logic transparent and integrated with Testing, in this generated `readme.md` (see the [TDD Report,](#tdd-report) at end).
+2. **Transparent Test / Logic Tracing:** further promote Agile collaboration, by making logic transparent and integrated with Testing
+
+   * See this generated [TDD Report,](#tdd-report) at and.
 
   
 &nbsp;&nbsp;
@@ -23,7 +25,7 @@ This is the sample project from API Logic Server, based on the Northwind databas
 
 ## Verify Installation
 
-You can confirm its working by installing and running [as described here](https://github.com/valhuber/TDD/wiki/Setup).
+You can confirm it is working by installing and running [as described here](https://github.com/valhuber/TDD/wiki/Setup).
 
 &nbsp;&nbsp;
 
@@ -69,7 +71,7 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 &nbsp;&nbsp;
 
-#### Also creates **API**
+#### Also Creates **API**
 
 It is not difficult to create a single endpoint API.  The problem is that it's quite a bit more work to create an endpoint for each table, with support for related data, pagination, filtering and sorting.
 
