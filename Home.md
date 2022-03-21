@@ -12,13 +12,17 @@ This project uses the sample app of [API Logic Server](https://github.com/valhub
   
 &nbsp;&nbsp;
 
-# Confirm Project Installation
-
-This project is the API Logic Server sample.  You can confirm its working by installing and running [as described here](https://github.com/valhuber/TDD/wiki/Setup).
+# Sample Project
 
 This is the sample project from API Logic Server, based on the Northwind database (sqlite database located in the `database` folder - no installation required):
 
 <figure><img src="https://github.com/valhuber/LogicBank/raw/main/images/nw.png"></figure>
+
+&nbsp;&nbsp;
+
+### Verify Installation
+
+You can confirm its working by installing and running [as described here](https://github.com/valhuber/TDD/wiki/Setup).
 
 &nbsp;&nbsp;
 
