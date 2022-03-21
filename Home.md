@@ -1,4 +1,4 @@
-# Automation: Agile, TDD Framework
+# Automation: Agile, TDD Process
 
 This project uses the sample app of [API Logic Server](https://github.com/valhuber/ApiLogicServer/blob/main/README.md) to illustrate:
   
