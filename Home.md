@@ -1,4 +1,4 @@
-# Automation in an Agile, TDD Framework
+# Automation: Agile, TDD Framework
 
 This project uses the sample app of [API Logic Server](https://github.com/valhuber/ApiLogicServer/blob/main/README.md) to illustrate:
   
@@ -12,9 +12,9 @@ This project uses the sample app of [API Logic Server](https://github.com/valhub
   
 &nbsp;&nbsp;
 
-# Confirm Project Installation: Install, Test Run
+# Confirm Project Installation
 
-This project is the API Logic Server sample.  Install and run [as described here](https://github.com/valhuber/TDD/wiki/Setup).
+This project is the API Logic Server sample.  You can confirm its working by installing and running [as described here](https://github.com/valhuber/TDD/wiki/Setup).
 
 This is the sample project from API Logic Server, based on the Northwind database (sqlite database located in the `database` folder - no installation required):
 
