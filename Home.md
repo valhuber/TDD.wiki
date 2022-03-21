@@ -70,7 +70,7 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 &nbsp;&nbsp;
 
-#### 1b. And **API**
+#### 1b. Also creates **API**
 
 It is not difficult to create a single endpoint API.  The problem is that it's quite a bit more work to create an endpoint for each table, with support for related data, pagination, filtering and sorting.
 
