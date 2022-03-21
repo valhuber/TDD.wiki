@@ -50,8 +50,12 @@ ApiLogicServer create-and-run --project_name=/localhost/ApiLogicProject --db_url
 
 &nbsp;&nbsp;
 
+#### 1a. Creates Admin App
 
-#### 1b. An **API**
+
+&nbsp;&nbsp;
+
+#### 1b. And **API**
 
 It is not difficult to create a single endpoint API.  The problem is that it's quite a bit more work to create an endpoint for each table, with support for related data, pagination, filtering and sorting.
 
@@ -80,12 +84,12 @@ You can [customize it](https://github.com/valhuber/ApiLogicServer#admin-app-cust
 
 &nbsp;&nbsp;
 
-#### 2a. Revise Data Model, rebuild
+#### 2a. Revise Data Model
 
 &nbsp;&nbsp;
 
 
-#### 2b. Uncover Features and Scenarios
+#### 2b. Uncover Features, Scenarios
 
 
 &nbsp;&nbsp;
