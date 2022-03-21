@@ -113,7 +113,7 @@ For example, see the `place_order.feature`, as tested by the `Bad Order: Custom 
 
 &nbsp;&nbsp;
 
-### Add Custom Service
+#### Add Custom Service
 
 While the automatically-created API is a great start, you may uncover a need for a custom service.  This is easy to add - it's only about 10 lines of Python (`api/customize_api.py`), since the logic (discussed below) is enforced by the underlying data access.  For details, [see here](https://github.com/valhuber/ApiLogicServer/blob/main/README.md#api-customization).
 
@@ -128,7 +128,7 @@ We now choose a scenario (e.g, `Bad Order`), and engage business users for a cle
 
 &nbsp;&nbsp;
 
-## 5. Declare Logic (same as spec!)
+## 5. Declare Logic (same as spec)
 
 Business Logic is the heart of the system, enforcing our business policies.  These consist of multi-table constraints and derivations, and actions such as sending email and messages.  A core TDD objective is to define and test such behavior.
 
