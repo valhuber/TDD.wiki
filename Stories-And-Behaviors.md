@@ -19,10 +19,10 @@ So that I can check credit and reorder products
 
 ## Behavior (aka Scenario)
 ```
-Given some initial context (the GIVEN),   ==> Class
+Given some initial context (the GIVEN),
    And other conditions,
-When an EVENT occurs,                     ==> Class
-Then ensure some OUTCOME,                 ==> Class
+When an EVENT occurs,
+Then ensure some OUTCOME,
    And other outcomes.
 ```
 
@@ -44,7 +44,7 @@ Then ensure ProductsAreReordered iff the reorder points execeeds recomputed Unit
 
 # Behave Framework
 
-See [the Behave docs](https://behave.readthedocs.io/en/stable/tutorial.html).
+This is a framework for defining and implementing tests as summarized below.  See [the Behave docs](https://behave.readthedocs.io/en/stable/tutorial.html).
 
 ## 1. Define `feature`
 
